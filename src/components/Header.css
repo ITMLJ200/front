@@ -1,0 +1,111 @@
+﻿header {
+    position: sticky;
+    top: 0;
+    z-index: 20;
+    background: rgba(4, 12, 7, 0.94);
+    border-bottom: 1px solid rgba(245, 196, 80, 0.12);
+    backdrop-filter: blur(18px);
+    padding: 18px 0;
+}
+
+.header-grid {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+    gap: 24px;
+}
+
+.branding {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.logo a {
+    font-size: clamp(1.6rem, 2.2vw, 2.8rem);
+    font-weight: 900;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: #f8efd5;
+}
+
+.branding p {
+    margin: 0;
+    color: #d6b976;
+    font-size: 0.95rem;
+}
+
+.nav-menu {
+    display: flex;
+    justify-content: center;
+    gap: 26px;
+    flex-wrap: wrap;
+}
+
+.nav-menu a {
+    color: #d9c999;
+    font-size: 0.95rem;
+    transition: color 0.2s ease;
+}
+
+.nav-menu a:hover {
+    color: #fff;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 16px;
+    flex-wrap: wrap;
+}
+
+.search-bar {
+    display: flex;
+    gap: 6px;
+}
+
+.search-bar input {
+    flex: 1;
+    min-width: 220px;
+    padding: 14px 16px;
+    border-radius: 14px 0 0 14px;
+    border: 1px solid rgba(245, 196, 80, 0.18);
+    background: rgba(255, 255, 255, 0.08);
+    color: #f7f0d9;
+}
+
+.search-bar input::placeholder {
+    color: rgba(247, 240, 217, 0.72);
+}
+
+.search-bar button {
+    border: 1px solid rgba(245, 196, 80, 0.18);
+    background: rgba(245, 196, 80, 0.12);
+    color: #f7f0d9;
+    padding: 0 16px;
+    border-radius: 0 14px 14px 0;
+    cursor: pointer;
+}
+
+.header-icons {
+    display: flex;
+    gap: 14px;
+}
+
+.header-icons a {
+    color: #f7f0d9;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 46px;
+    height: 46px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.08);
+    transition: transform 0.2s ease, background 0.2s ease;
+}
+
+.header-icons a:hover {
+    transform: translateY(-2px);
+    background: rgba(245, 196, 80, 0.18);
+}

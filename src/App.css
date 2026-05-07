@@ -1,0 +1,203 @@
+﻿.App {
+    min-height: 100vh;
+    background: radial-gradient(circle at top left, rgba(245, 196, 80, 0.12), transparent 20%),
+        radial-gradient(circle at bottom right, rgba(20, 180, 115, 0.08), transparent 28%),
+        linear-gradient(180deg, #081710 0%, #07120e 42%, #06130f 100%);
+    color: #f7f3e1;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 22px 56px;
+}
+
+.hero-banner {
+    display: grid;
+    grid-template-columns: 1.7fr 1fr;
+    gap: 28px;
+    align-items: center;
+    margin: 36px auto 40px;
+    padding: 40px;
+    border-radius: 34px;
+    background: linear-gradient(180deg, rgba(16, 38, 23, 0.98), rgba(10, 20, 12, 0.98));
+    box-shadow: 0 32px 90px rgba(0, 0, 0, 0.28);
+    border: 1px solid rgba(245, 196, 80, 0.12);
+}
+
+.hero-copy {
+    color: #f9f2d8;
+}
+
+.hero-badge {
+    display: inline-flex;
+    padding: 12px 20px;
+    border-radius: 999px;
+    background: rgba(245, 196, 80, 0.18);
+    color: #f5d68d;
+    font-size: 0.82rem;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    margin-bottom: 18px;
+}
+
+.hero-copy h1 {
+    margin: 0;
+    font-size: clamp(2.8rem, 4vw, 4.4rem);
+    line-height: 1.02;
+    letter-spacing: -0.04em;
+    max-width: 14ch;
+}
+
+.hero-copy p {
+    margin: 22px 0 30px;
+    max-width: 700px;
+    color: #d7cfa2;
+    font-size: 1rem;
+    line-height: 1.85;
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+}
+
+.hero-panel {
+    display: grid;
+    gap: 18px;
+}
+
+.hero-stat {
+    padding: 28px 24px;
+    border-radius: 28px;
+    background: linear-gradient(180deg, rgba(21, 67, 41, 0.94), rgba(11, 24, 15, 0.98));
+    border: 1px solid rgba(245, 196, 80, 0.12);
+}
+
+.hero-stat span {
+    display: block;
+    font-size: 2.4rem;
+    font-weight: 800;
+    color: #f9e8be;
+}
+
+.hero-stat p {
+    margin: 10px 0 0;
+    color: #b6a979;
+    font-size: 0.95rem;
+}
+
+.welcome-section {
+    margin: 26px auto 40px;
+}
+
+.welcome-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    background: rgba(15, 34, 19, 0.94);
+    border-radius: 26px;
+    border: 1px solid rgba(245, 196, 80, 0.14);
+    padding: 28px 30px;
+    box-shadow: 0 24px 68px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.welcome-card h2 {
+    margin: 10px 0 8px;
+    font-size: clamp(2rem, 2.4vw, 2.6rem);
+    color: #f5e4b3;
+}
+
+.welcome-card p {
+    margin: 0;
+    color: #c9bea0;
+    line-height: 1.7;
+}
+
+.welcome-meta {
+    margin-top: 12px;
+    color: #a29c82;
+}
+
+.subtitle {
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 0.8rem;
+    color: #d6b976;
+    font-weight: 700;
+}
+
+.primary-btn {
+    border: none;
+    color: #111410;
+    background: linear-gradient(135deg, #f5c25b 0%, #d17b2f 100%);
+    padding: 16px 22px;
+    border-radius: 18px;
+    cursor: pointer;
+    box-shadow: 0 24px 56px rgba(209, 123, 47, 0.22);
+    font-weight: 700;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.primary-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 30px 72px rgba(209, 123, 47, 0.3);
+}
+
+.secondary-btn {
+    border: none;
+    background: rgba(255, 255, 255, 0.08);
+    color: #f7efd8;
+    padding: 16px 22px;
+    border-radius: 18px;
+    cursor: pointer;
+    font-weight: 700;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.secondary-btn:hover {
+    transform: translateY(-3px);
+    background: rgba(255, 255, 255, 0.16);
+}
+
+.dashboard-panel {
+    margin-bottom: 40px;
+    padding: 34px 32px;
+    border-radius: 32px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(245, 196, 80, 0.1);
+    box-shadow: 0 28px 74px rgba(0, 0, 0, 0.18);
+}
+
+.dashboard-panel-inner h2 {
+    margin: 12px 0 16px;
+    font-size: clamp(2.1rem, 3vw, 3rem);
+    color: #f8e7b2;
+}
+
+.dashboard-panel-inner p {
+    margin: 0;
+    color: #c9bc96;
+    max-width: 780px;
+    line-height: 1.8;
+}
+
+.fade-in {
+    animation: fadeInUp 0.8s ease forwards;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(24px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
